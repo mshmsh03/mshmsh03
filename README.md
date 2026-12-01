@@ -1,4 +1,4 @@
-<img alt="Hi, I'm Mustafa Deari Ahmed. I'm a Computer Engineering student. Caffeine level: 0%. Warning: running on willpower alone" src="assets/terminal.svg">
+<img alt="Hi, I'm Mustafa Deari Ahmed. I'm a Computer Engineering student. Work: websites, point-of-sale apps, print design, hardware repair, Claude skills. Caffeine level: 0%. Warning: running on willpower alone" src="assets/terminal.svg">
 
 **Portfolio:** [mshmsh03.github.io/MyWeb](https://mshmsh03.github.io/MyWeb/)
 
