@@ -15,7 +15,12 @@ Free and open source. Install any of them with `npx skills add mshmsh03/<name>`.
 
 ### Apps
 
-Offline point-of-sale and business apps for shops and companies, built with Flutter for Windows, Linux, macOS and Android. They are client work, so the code is private.
+Offline apps for shops, restaurants and companies, in Kurdish, Arabic and English, for Windows, Linux, macOS and Android. Most of them are client work, so the code is private.
+
+- **Restaurant and kiosk tills:** menus with sauces and add-ons, daily order numbers, kitchen tickets and printed receipts, paid in dinars or dollars.
+- **Pharmacy point of sale:** sales by barcode, and stock that keeps track of expiry dates.
+- **Factory management:** orders, stock, costs and accounts for a factory with several branches, including how much material each order loses.
+- **Car collection tracker:** an Android app for logging cars and seeing how rare they are.
 
 ### Small tools
 
