@@ -13,9 +13,9 @@ Free and open source. Install any of them with `npx skills add mshmsh03/<name>`.
 | [mshmsh-video](https://github.com/mshmsh03/mshmsh-video) | Interviews you, then writes, builds and delivers a video in Remotion, with narration, captions and music. |
 | [mshmsh-study](https://github.com/mshmsh03/mshmsh-study) | Turns lectures and slides into a study lab with quizzes, flashcards, practice problems and a timed final. |
 
-### Apps
+### What I do
 
-I build offline apps for shops, restaurants, pharmacies and factories, in Kurdish, Arabic and English. Every project is different, and that's what I like: I enjoy taking on new ones and I'm curious to find out how to solve each of them. Most are client work, so the code is private.
+I build websites, apps for shops, restaurants, pharmacies and factories, and Claude skills. I also design print work like menus and packaging, and I repair hardware. Every project is different, and that's what I like: I enjoy taking on new ones and I'm curious to find out how to solve each of them. Most of it is client work, so the code is private.
 
 ### Small tools
 
