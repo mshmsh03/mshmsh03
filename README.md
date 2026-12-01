@@ -1,6 +1,4 @@
-## Hi, I'm Mustafa Deari Ahmed
-
-I'm a Computer Engineering student
+<img alt="Hi, I'm Mustafa Deari Ahmed. I'm a Computer Engineering student" src="assets/terminal.svg">
 
 **Portfolio:** [mshmsh03.github.io/MyWeb](https://mshmsh03.github.io/MyWeb/)
 
