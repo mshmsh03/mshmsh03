@@ -15,11 +15,6 @@ Free and open source. Install any of them with `npx skills add mshmsh03/<name>`.
 | [mshmsh-video](https://github.com/mshmsh03/mshmsh-video) | Interviews you, then writes, builds and delivers a video in Remotion, with narration, captions and music. |
 | [mshmsh-study](https://github.com/mshmsh03/mshmsh-study) | Turns lectures and slides into a study lab with quizzes, flashcards, practice problems and a timed final. |
 
-### Websites
-
-- [brightvolition.com](https://brightvolition.com): an engineering company in Sulaymaniyah
-- [ellincompany.com](https://ellincompany.com): a Grade 1 contractor in Sulaymaniyah
-
 ### Apps
 
 Offline point-of-sale and business apps for shops and companies, built with Flutter for Windows, Linux, macOS and Android. They are client work, so the code is private.
