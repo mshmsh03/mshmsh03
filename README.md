@@ -1,6 +1,6 @@
 ## Hi, I'm Mustafa Deari Ahmed
 
-I'm a Computer Engineering student at Tishk International University in Erbil, Kurdistan. I build websites and offline point-of-sale apps for businesses here, write skills for Claude, and repair hardware. Almost everything I make works in Kurdish, Arabic and English, with right-to-left layouts done properly.
+I'm a Computer Engineering student
 
 **Portfolio:** [mshmsh03.github.io/MyWeb](https://mshmsh03.github.io/MyWeb/)
 
@@ -17,16 +17,13 @@ Free and open source. Install any of them with `npx skills add mshmsh03/<name>`.
 
 ### Websites
 
-- [brightvolition.com](https://brightvolition.com): an engineering company in Sulaymaniyah ([code](https://github.com/mshmsh03/brightvolition))
-- [ellincompany.com](https://ellincompany.com): a Grade 1 contractor in Sulaymaniyah ([code](https://github.com/mshmsh03/ellincompany))
-- [My portfolio](https://mshmsh03.github.io/MyWeb/) ([code](https://github.com/mshmsh03/MyWeb))
+- [brightvolition.com](https://brightvolition.com): an engineering company in Sulaymaniyah
+- [ellincompany.com](https://ellincompany.com): a Grade 1 contractor in Sulaymaniyah
 
 ### Apps
 
-Offline point-of-sale and business apps for shops and companies, built with Flutter for Windows, Linux, macOS and Android. They are client work, so the code is private. [Qasa](https://mshmsh03.github.io/MyWeb/en/projects/qasa/) is a sample that shows how they work.
+Offline point-of-sale and business apps for shops and companies, built with Flutter for Windows, Linux, macOS and Android. They are client work, so the code is private.
 
 ### Small tools
 
 - [steam-demo-remover](https://github.com/mshmsh03/steam-demo-remover): removes every demo license from a Steam account in one run.
-
-**I work with** Flutter and Dart, Next.js, React and Tailwind CSS, JavaScript and TypeScript, Python, and Remotion.
