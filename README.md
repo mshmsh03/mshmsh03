@@ -4,12 +4,12 @@
 
 ### Claude skills
 
-Free and open source. Install any of them with `npx skills add mshmsh03/<name>`.
+Free and open source. Get them all from one place, [mshmsh03/mshmsh-skills](https://github.com/mshmsh03/mshmsh-skills), and they keep themselves up to date: in the Claude app, add it under Customize > Plugins > Add marketplace with Sync automatically on; in Claude Code, run `claude plugin marketplace add mshmsh03/mshmsh-skills`.
 
 | Skill | What it does |
 | --- | --- |
-| [mshmsh-code](https://github.com/mshmsh03/mshmsh-code) | Builds and audits software like a senior engineer. Every big decision comes to you as clear options with a recommendation. |
-| [mshmsh-visual-design](https://github.com/mshmsh03/mshmsh-visual-design) | Designs websites, apps, logos, packaging and print. Offers each change as 2 to 4 options with previews and changes nothing without asking. |
+| [mshmsh-code](https://github.com/mshmsh03/mshmsh-code) | Builds and audits software like a senior engineer, including how its screens work and look. Every big decision comes to you as clear options with a recommendation. |
+| [mshmsh-visual-design](https://github.com/mshmsh03/mshmsh-visual-design) | Graphic design: logos, brand identities, packaging, illustration, posters and print. Offers each change as 2 to 4 options with previews and changes nothing without asking. |
 | [mshmsh-video](https://github.com/mshmsh03/mshmsh-video) | Interviews you, then writes, builds and delivers a video in Remotion, with narration, captions and music. |
 | [mshmsh-study](https://github.com/mshmsh03/mshmsh-study) | Turns lectures and slides into a study lab with quizzes, flashcards, practice problems and a timed final. |
 
